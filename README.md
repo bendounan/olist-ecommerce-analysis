@@ -39,15 +39,19 @@ olist-ecommerce-analysis/
 └── README.md
 ```
 
-## Setup and run
+## Setup
 
 ```bash
-git clone https://github.com/<your-username>/olist-ecommerce-analysis.git
+git clone https://github.com/bendounan/olist-ecommerce-analysis.git
 cd olist-ecommerce-analysis
-python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
+```
 
-# Place the Kaggle CSVs in data/raw/ (see data/README.md), then:
+Download the dataset into `data/raw/` as described in [data/README.md](data/README.md).
+
+## Run
+
+```bash
 cd src
 python load_data.py
 python rfm_segmentation.py
